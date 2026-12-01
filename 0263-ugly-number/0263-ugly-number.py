@@ -1,6 +1,10 @@
 class Solution:
     def isUgly(self, n: int) -> bool:
 
+
+        # Solution 1 - Brute force 
+        # Time - O(logn)
+        # Space - O(1)
         
         if n <= 0:
             return False
