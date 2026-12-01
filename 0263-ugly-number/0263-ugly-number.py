@@ -14,5 +14,4 @@ class Solution:
                 n = n // 5
             else:
                 return False
-        print(n)
         return True
