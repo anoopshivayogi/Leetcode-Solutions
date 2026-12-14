@@ -10,9 +10,7 @@ class Solution:
 
         heapq.heapify(nums)
 
-        res = abs(heapq.heappop(nums) * heapq.heappop(nums) * (10**5))
-
-        return res
+        return heapq.heappop(nums) * heapq.heappop(nums) * (10**5)
 
 
 
